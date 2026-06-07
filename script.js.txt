@@ -1,0 +1,3 @@
+<button class="dismiss-action" onclick="window.location.reload();">
+    I authorize this transaction
+</button>

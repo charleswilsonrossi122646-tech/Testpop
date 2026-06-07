@@ -1,0 +1,130 @@
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background-color: #f5f7fa;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    max-width: 450px;
+    width: 100%;
+    padding: 30px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    font-style: italic;
+    color: #003087;
+    margin-bottom: 20px;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #0079C1;
+}
+
+h1 {
+    font-size: 24px;
+    color: #2c2e2f;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.description {
+    font-size: 14px;
+    color: #6c7378;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.highlight-red {
+    color: #d9383a;
+    font-weight: bold;
+}
+
+.highlight-dark {
+    color: #2c2e2f;
+    font-weight: bold;
+}
+
+.log-details {
+    background-color: #fcfcfd;
+    border: 1px solid #f0f2f5;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: left;
+    margin-bottom: 30px;
+    font-size: 13px;
+    color: #6c7378;
+    line-height: 1.8;
+}
+
+.log-details div {
+    margin-bottom: 4px;
+}
+
+.log-details strong {
+    color: #2c2e2f;
+    display: inline-block;
+    width: 120px;
+}
+
+.status-red {
+    color: #d9383a;
+    font-weight: bold;
+}
+
+.support-line {
+    font-size: 14px;
+    color: #2c2e2f;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+.btn-call {
+    display: block;
+    background-color: #0070ba;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 14px;
+    border-radius: 25px;
+    margin-bottom: 25px;
+    transition: background-color 0.2s;
+}
+
+.btn-call:hover {
+    background-color: #005ea6;
+}
+
+.footer-link {
+    font-size: 12px;
+    color: #a6abb0;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.dismiss-action {
+    background: #f2f4f7;
+    color: #0070ba;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 18px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.dismiss-action:hover {
+    background: #e7eaee;
+}
